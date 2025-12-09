@@ -488,7 +488,9 @@ const App = () => {
           zIndex: 10,
         }}
       >
-        <h2 style={{ margin: "0 0 10px 0", color: "#333" }}>📝 作文本字帖生成器</h2>
+        <h2 style={{ margin: "0 0 10px 0", color: "#333" }}>
+          📝 作文本字帖生成器
+        </h2>
 
         {/* Student Info Section */}
         <div style={{ borderBottom: "1px solid #eee", paddingBottom: "15px" }}>
